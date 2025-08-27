@@ -1,0 +1,3 @@
+/app/ChimeraLegion/build/CMakeFiles/ChimeraLegion.dir
+/app/ChimeraLegion/build/CMakeFiles/edit_cache.dir
+/app/ChimeraLegion/build/CMakeFiles/rebuild_cache.dir
